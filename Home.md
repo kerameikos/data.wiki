@@ -23,6 +23,7 @@ The ID should generally be a human readable string that follows the preferred En
 * Alternative Label (skos:altLabel): Optional alternative labels for a concept. Include as many as necessary.
 * Definition (skos:definition): The definition of the concept. Limit one per language. English is required.
 * Scope Note (skos:scopeNote): Information governing the scope and usage of a concept. This is unlikely to be used under normal circumstances.
+
 ###Linking
 * Bibliographic Source (dcterms:source): Presently, this should be a URI to the Worldcat or JSTOR permalink. The Worldcat permalink is located at the top right of the page and follows the format [http://www.worldcat.org/oclc/1093987](http://www.worldcat.org/oclc/1093987). The JSTOR link is under "Article Stable URL" on the right side of the page, following the format [http://www.jstor.org/stable/3047700](http://www.jstor.org/stable/3047700).
 * Exact Match (skos:exactMatch): An exactly matching concept in a different thesaurus system, such as a Getty AAT or Pleiades URI.
